@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="src/FitModule.API/FitModule.API.csproj" />
+  <Project Path="src/FitModule.Billing.Contracts/FitModule.Billing.Contracts.csproj" />
+  <Project Path="src/FitModule.Billing/FitModule.Billing.csproj" />
+  <Project Path="src/FitModule.Communication.Contracts/FitModule.Communication.Contracts.csproj" />
+  <Project Path="src/FitModule.Communication/FitModule.Communication.csproj" />
+  <Project Path="tests/FitModule.IntegrationTests/FitModule.IntegrationTests.csproj" />
+  <Project Path="src/FitModule.Members.Contracts/FitModule.Members.Contracts.csproj" />
+  <Project Path="src/FitModule.Members/FitModule.Members.csproj" />
+  <Project Path="src/FitModule.Scheduling.Contracts/FitModule.Scheduling.Contracts.csproj" />
+  <Project Path="src/FitModule.Scheduling/FitModule.Scheduling.csproj" />
+</Solution>

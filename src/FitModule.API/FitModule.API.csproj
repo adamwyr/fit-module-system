@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MediatR" Version="14.1.0" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.4" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="10.1.5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FitModule.Members\FitModule.Members.csproj" />
+    <ProjectReference Include="..\FitModule.Billing\FitModule.Billing.csproj" />
+    <ProjectReference Include="..\FitModule.Communication\FitModule.Communication.csproj" />
+    <ProjectReference Include="..\FitModule.Scheduling\FitModule.Scheduling.csproj" />
+    <ProjectReference Include="..\FitModule.Members.Contracts\FitModule.Members.Contracts.csproj" />
+    <ProjectReference Include="..\FitModule.Scheduling.Contracts\FitModule.Scheduling.Contracts.csproj" />
+    <ProjectReference Include="..\FitModule.Billing.Contracts\FitModule.Billing.Contracts.csproj" />
+    <ProjectReference Include="..\FitModule.Communication.Contracts\FitModule.Communication.Contracts.csproj" />
+  </ItemGroup>
+
+</Project>
